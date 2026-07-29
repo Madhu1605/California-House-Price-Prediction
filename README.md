@@ -16,9 +16,3 @@ This project predicts California house prices using Machine Learning.
 - model.pkl
 - columns.pkl
 - housing.csv
-
-## ▶️ How to Run
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
